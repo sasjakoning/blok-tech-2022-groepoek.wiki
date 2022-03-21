@@ -1,6 +1,8 @@
 ## Werk documentatie
-* [Idee en concepten](link naar page)
+* [Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
+* [Coding standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/coding)
+* [Github rules](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/github)
 
 
 ## Logboek
-* [research en design](link naar page)
+* [research en design](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/logboek)
