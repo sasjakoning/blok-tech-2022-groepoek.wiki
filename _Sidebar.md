@@ -1,7 +1,7 @@
 ## Werk documentatie
 * [Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
 * [Coding standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/coding)
-* [Github rules](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/github)
+* [Github standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/github)
 
 
 ## Logboek

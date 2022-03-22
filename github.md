@@ -42,6 +42,8 @@ de branches kan je bekijken in Github onder het tabje "branches"
 Branch namen moeten passend zijn. In ons geval gebruik je voornamelijk "feature" voor de naam van jouw feature. Bijvoorbeeld `feature-likedislike`.
 
 visuele weergave:
+
 ![afbeelding branches visueel](images/branches-workflow.png)
+
 (bron: https://codingsight.com/git-branching-naming-convention-best-practices/)
 
