@@ -6,3 +6,6 @@
 
 ## Logboek
 * [research en design](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/logboek)
+
+## Research
+* [research en design](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/logboek)
