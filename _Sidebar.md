@@ -9,3 +9,6 @@
 
 ## Research
 * [Topic - node mailer](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
+
+## Modules
+* [Module - Hbs (seeker page)(https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
