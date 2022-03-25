@@ -9,7 +9,7 @@
 Het goal met ons design is het over brengen van een liefdes gevoel, tijdens het voorzien van een goede interact & qualiteit. Look & Feel van hoe ons thema is geïmplementeerd, is te vinden op in onze applicatie.
 
 ## Typography
-Wij hebben gekozen voor de font "Roboto", hij goed leesbaar is. Het heeft een mechanisch skelet en de vormen zijn grotendeels geometrisch. Tegelijkertijd heeft het lettertype vriendelijke en open rondingen. En dat is een goede combi van onze look en feel die wij willen over brengen
+Wij hebben gekozen voor de font "Roboto", hij goed leesbaar is. Het heeft een mechanisch skelet en de vormen zijn grotendeels geometrisch. Tegelijkertijd heeft het lettertype vriendelijke en open rondingen. En dat is een goede combi van onze look en feel die wij willen over brengen <br>
 <img width="366" alt="Screenshot 2022-03-25 at 17 03 54" src="https://user-images.githubusercontent.com/94401597/160157649-1a7dfe6d-9e6f-4579-83bc-72a4e483c59e.png">
 
 
