@@ -14,4 +14,4 @@
 * [Module - Hbs "seekerpage"](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
 
 ## Proces
-* [Week 1](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
+* [Week 1](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/_new#week-1)
