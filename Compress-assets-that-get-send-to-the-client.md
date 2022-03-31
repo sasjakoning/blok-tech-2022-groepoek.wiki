@@ -2,7 +2,5 @@ Error handeling verwijst naar hoe Express fouten opvangt en verwerkt die zowel s
 
 
 
-Bronnen:
-https://www.youtube.com/results?search_query=error-handling-in-nodejs 
-https://www.youtube.com/watch?v=14m-gY9n6OQ
-https://www.youtube.com/watch?v=xdsm3QMSX6c
+Bronnen: <br>
+https://www.npmjs.com/package/compression
