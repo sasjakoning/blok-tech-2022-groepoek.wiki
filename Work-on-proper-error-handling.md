@@ -42,3 +42,26 @@ const anAsyncTask = async () => {
  }
 }
 ```
+.catch() errors in een promise
+```
+function getUserWithPromise(id) {
+ return new Promise((resolve, reject) => {
+ getUser(id, function(user) {
+ if (!user) {
+ return reject(new 404ApiError('No user found.'))
+ }
+
+ resolve(user)
+ })
+ })
+}
+
+getUserWithPromise(1)
+ .then(user => {
+ const user = user
+ ...
+ })
+ .catch(err => {
+ logError(error)
+ })
+```
