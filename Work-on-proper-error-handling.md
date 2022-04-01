@@ -65,3 +65,10 @@ getUserWithPromise(1)
  logError(error)
  })
 ```
+
+### Callback function
+Om een error asynchroon te laten tonen kun je een callback function gebruiken, hierin is een van de parameters 0 en de ander vol. Deze functie ziet er als volgt uit:
+```
+callback(err, result)
+```
+De eerste parameter `err` is de error, wanneer er geen error is is deze null. De tweede parameter is `result` wanneer deze null is betekend het dat de code het gewenste resultaat niet kan ophalen en is er een error.
