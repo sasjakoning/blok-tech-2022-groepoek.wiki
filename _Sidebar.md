@@ -10,6 +10,7 @@
 ## Research
 * [Topic - node mailer](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
 * [Topic - Compress assets that get send to the client](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Compress-assets-that-get-send-to-the-client)
+* [Topic - Work on proper error handling](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Work-on-proper-error-handling)
 
 ## Modules
 * [Module - Hbs "seekerpage"](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
