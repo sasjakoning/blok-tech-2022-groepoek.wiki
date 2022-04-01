@@ -26,3 +26,19 @@ console.log(error.stack)
 `error.stack` laat zien waar de error precies vandaan komt. Met `error.message` kan je zien wat er precies mis gaat.
 
 Een goede manier om error handling toe te passen is door in een  async/await functie try-catch toe te passen of het gebruik van .catch() errors in een promise.
+
+async/await functie
+```
+const anAsyncTask = async () => {
+ try {
+ const user = await getUser()
+ const cart = await getCart(user)
+
+ return cart
+ } catch (error) {
+ console.error(error)
+ } finally {
+ await cleanUp()
+ }
+}
+```
