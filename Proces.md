@@ -15,3 +15,8 @@ Deze week hebben vooral gekeken naar hoe GitHub werkt in een groepje (branches, 
 
 ***
 # Week 2
+
+Deze week hebben we ieders onze eigen feature uitgewerkt. We hebben elkaar geholpen als we vast liepen en hebben ook elk onze eigen topic uitgewerkt. 
+| Sasja  | Chris | Sandra  | Romy | Megan |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bundler | Node Mailer | Topic....  | Compression  |  Topic... |
