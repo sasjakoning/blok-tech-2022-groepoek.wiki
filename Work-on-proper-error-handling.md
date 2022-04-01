@@ -14,3 +14,13 @@ Operational Errors zijn errors die plaats vinden bij het runnen van het bestand.
 Programmer Errors zijn errors die plaats vinden bij fouten/problemen in de code. Veel voorkomende voorbeelden van dit soort errors zijn:
 * called an asynchronous function without a callback
 * passed incorrect parameters in a function
+
+## Error Object
+Error Object is een standaard ingebouwd object in Node.js en geeft je informatie over een error wanneer deze voor komt. 
+
+Een error message roep je op de volgende manier op:
+```
+const error = new Error("An error message")
+console.log(error.stack)
+```
+`error.stack` laat zien waar de error precies vandaan komt. Met `error.message` kan je zien wat er precies mis gaat.
