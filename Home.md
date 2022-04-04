@@ -9,12 +9,13 @@ Deze zal worden beheerd door team 2 met de teamleden:
 * Romy-Thu Zwijnenburg | 500859293
 
 ***
+[💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
 
 ## Wat ga je hier vinden
 In deze Wiki vind je alle documentatie die hoort bij ons concept. Tijdens dit concept hebben wij onderzoek gedaan, afspraken gemaakt en informatie bijgehouden die wij nodig hebben voor deze applicatie
 
-Zo vind je in bij het hoofdstuk Applicatie ons Concept en onder andere de Job Stories en Requirement list.
-Bij het hoofdstuk Topics vind je van iedere van ons een onderzoek naar een onderwerp die we hebben toegepast in onze applicatie neem maar eens een kijkje bij Gulp.js of bij Sending Emails.
-En misschien wel het belangrijkst hoofdstuk is de Afspraken. Hier vind je alles over de afspraken die we hebben gemaakt als het gaat om bijvoorbeeld onze Git Stratagy maar ook onze Mappenstructuur.
+Zo vind je in bij het hoofdstuk Applicatie ons [💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept) en onder andere de [💂🏼 Job Stories](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Job-Stories) en [🔖 Requirment list](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Requirmentlist).
 
-Kijk gerust rond op deze wiki en misschien leer je ook nog nieuwe dingen, of snap je waarom er bepaalde keuzes gemaakt zijn als het gaat om onze applicatie.
+Bij het hoofdstuk Topics vind je van ieder team lid een onderzoek naar een "topic" die wij hebben verwerkt in onze applicatie. Verder omdat iedereen wel andere werk wijze heeft hebben wij een hoofdstuk met afspraken. Hier vind je alles over [💻Github standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/github) & [🚩Coding standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/coding). Want zo kunnen we goed samen werken zonder dat er verwarring komt.
+
+Kijk gerust rond op deze wiki en misschien leer je ook nog nieuwe dingen, of snap je waarom er bepaalde keuzes gemaakt zijn als het gaat om onze applicatie👾.
