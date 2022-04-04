@@ -5,7 +5,7 @@
 * [💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
 * [🎨 Design](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/%F0%9F%8E%A8-Design)
 * [💂🏼 Job Stories]()
-* [🔖 Requirment list]()
+* [🔖 Requirment list](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Requirmentlist)
 
 ## Topics
 * [👾Chris - node mailer](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
