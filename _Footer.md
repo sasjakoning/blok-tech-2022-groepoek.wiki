@@ -1,1 +1,1 @@
-Wiki voor Blok-Tech-groepoek | Sasja Koning | Romy-Thu Zwijnenburg | Chris Gabriel III | Sandra Heijnekamp | Megan de Ruig | Klas: Tech-2
+Wiki voor Blok-Tech-groepoek | Sasja Koning | Romy-Thu Zwijnenburg | Chris Gabriel III | Sandra Heijnekamp | Megan de Ruig | Klas: Tech-2| Team 2
