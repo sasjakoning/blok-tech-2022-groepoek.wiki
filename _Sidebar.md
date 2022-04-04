@@ -1,5 +1,5 @@
 ## Inhoudsopgave
-* [🏠Home](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
+* [🏠Home](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki)
 
 ## Applicatie
 * [💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
