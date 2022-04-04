@@ -4,7 +4,7 @@
 ## Applicatie
 * [💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
 * [🎨 Design](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/%F0%9F%8E%A8-Design)
-* [💂🏼 Job Stories]()
+* [💂🏼 Job Stories](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Job-Stories)
 * [🔖 Requirment list](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Requirmentlist)
 
 ## Topics
