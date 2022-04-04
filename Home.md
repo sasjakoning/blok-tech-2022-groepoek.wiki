@@ -9,8 +9,6 @@ Deze zal worden beheerd door team 2 met de teamleden:
 * Romy-Thu Zwijnenburg | 500859293
 
 ***
-[💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
-
 ## Wat ga je hier vinden
 In deze Wiki vind je alle documentatie die hoort bij ons concept. Tijdens dit concept hebben wij onderzoek gedaan, afspraken gemaakt en informatie bijgehouden die wij nodig hebben voor deze applicatie
 
