@@ -24,9 +24,3 @@ Volledige pallet is hieronder de te zien: <br>
 
 **Dislike** <br>
 ![dislike](https://user-images.githubusercontent.com/94401597/160158305-b7a7c116-780c-4b64-bcf9-905246cae00d.svg)
-
-**Like button** <br>
-![like](https://user-images.githubusercontent.com/94401597/160158088-60114abb-b551-41da-a1ac-87d255c32e21.svg)
-
-**Like button** <br>
-![like](https://user-images.githubusercontent.com/94401597/160158088-60114abb-b551-41da-a1ac-87d255c32e21.svg)
