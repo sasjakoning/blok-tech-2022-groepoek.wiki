@@ -72,3 +72,9 @@ Om een error asynchroon te laten tonen kun je een callback function gebruiken, h
 callback(err, result)
 ```
 De eerste parameter `err` is de error, wanneer er geen error is is deze null. De tweede parameter is `result` wanneer deze null is betekend het dat de code het gewenste resultaat niet kan ophalen en is er een error.
+
+## Bronnen
+* https://sematext.com/blog/node-js-error-handling/
+* https://auth0.com/docs/troubleshoot/error-handling-best-practices
+* https://gist.github.com/learncfinaweek/4121404
+* https://www.openbookproject.net/books/mi2pwjs/ch04.html
