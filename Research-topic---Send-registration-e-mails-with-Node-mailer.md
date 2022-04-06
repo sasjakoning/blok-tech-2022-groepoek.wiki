@@ -9,3 +9,4 @@ npm install nodemailer
 ```
 ![nm_logo_200x136](https://user-images.githubusercontent.com/94401597/159918204-8e21eb96-ccc1-4477-abad-b7933b008d96.png)
 
+het toevoegen is helaas nog niet succesvol geweest. 
