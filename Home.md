@@ -2,7 +2,7 @@
 
 Deze zal worden beheerd door team 2 met de teamleden:
 
-* Megan de Ruig | 5008 
+* Megan de Ruig | 500850089 
 * Chris Gabriel III | 500849088
 * Sasje Koning | 5008
 * Sandra Heijnekamp | 500850476
