@@ -14,8 +14,8 @@ Wij hebben gekozen voor de font "Roboto", hij goed leesbaar is. Het heeft een me
 
 
 ## Colors
-Voor ons pallet hebben we gekozen voor kleuren die in onze ogen een love theme gaven. Not the basis white and red. Een combi van warme en lieve kleuren. Deze kleuren zijn in RGB.
-Volledige pallet is hieronder de te zien: <br>
+Voor ons kleurenpalet hebben we gekozen voor kleuren die in onze ogen een love theme gaven. Not the basis white and red. Een combi van warme en lieve kleuren. Deze kleuren zijn in RGB.
+De volledige palet is hieronder te zien: <br>
 ![Asset 1](https://user-images.githubusercontent.com/94401597/160153410-8c063098-3a37-46ab-b5d5-a9ea0633703b.png)
 
 ## Shapes & Interaction
