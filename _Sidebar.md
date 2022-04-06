@@ -11,6 +11,7 @@
 * [👾Chris - node mailer](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Research-topic---Send-registration-e-mails-with-Node-mailer)
 * [👽Romy - Compress assets that get send to the client](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Compress-assets-that-get-send-to-the-client)
 * [🎃Sandra - Work on proper error handling](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Work-on-proper-error-handling)
+* [🔒 Megan - Security](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Topic-Security)
 
 ## Afspraken
 * [🚩Coding standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/coding)
