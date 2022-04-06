@@ -4,8 +4,8 @@ Hieronder staan de 4 job stories die passen bij ons concept. Zo weten we wat de 
 ***
 ## Job stories
 1. Voordat ik een match vind, wil ik kunnen filteren op games, zodat ik met iemand kan samen spelen.
-2. Voordat ik begin met liken & dislike, wil ik een account aanmaken, zodat ik altijd kan inloggen.
-3. Wanneer ik een account heb, wil ik mijn account kunnen wijzigen, zodat ik mijn profiel foto kan wijzigen of mijn intresses/games.
-4. Als ik begin met dislike & like, wil ik graag kunnen filteren op platforms, zodat ik met mijn match op het zelfde platform kan praten.
+2. Voordat ik begin met liken & disliken, wil ik een account aanmaken, zodat ik altijd kan inloggen.
+3. Wanneer ik een account heb, wil ik mijn account kunnen wijzigen, zodat ik mijn profiel up to date kan houden.
+4. Als ik begin met dislike & like, wil ik graag kunnen filteren op platforms, zodat ik met mijn match op hetzelfde platform kan praten.
 
 ***
