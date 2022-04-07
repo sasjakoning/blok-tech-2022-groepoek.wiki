@@ -19,12 +19,13 @@ Zodra de reacties zijn gecomprimeerd, zien we dat de bestandsgrootte met gemidde
 JS- en CSS-bestanden hebben de neiging om groter te worden vanwege de newlinevermeldingen in het bestand. Voor ons mensen helpt het om regels code over meerdere regels te verdelen, maar voor een compiler maakt het niet uit.
 
 Om CSS en JS te verkleinen, heb ik de express-module gebruikt, minifyzie [minify](https://www.npmjs.com/package/minify).<br>
-<img width="567" alt="Screenshot 2022-04-07 at 01 43 21" src="https://user-images.githubusercontent.com/94401597/162091988-5ca91ddf-ac83-4aac-9fba-edca4cc26621.png">
+
 
 In deze schermafbeelding zien we dat de bestanden vrij groot zijn en dus meer bandbreedte nodig hebben om correct te laden.
+<img width="719" alt="Screenshot 2022-04-07 at 12 00 28" src="https://user-images.githubusercontent.com/94401597/162175376-45730fd3-5c37-4308-b531-666c3769f512.png">
 
 Na het verkleinen, verwijderen van de newlines, zien we dat de bestandsgrootte drastisch wordt verkleind:
-<img width="565" alt="Screenshot 2022-04-07 at 01 43 08" src="https://user-images.githubusercontent.com/94401597/162091972-037c98e8-71a5-42db-95bc-858adff37961.png">
+<img width="708" alt="Screenshot 2022-04-07 at 12 00 59" src="https://user-images.githubusercontent.com/94401597/162175441-0b062645-00ab-4d90-b86a-047a082d8104.png">
 
 
 
