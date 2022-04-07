@@ -24,6 +24,8 @@ Deze code wordt geactiveerd wanneer de gebruiker zijn/haar wachtwoord intypt en 
 
 ![Screenshot (219)](https://user-images.githubusercontent.com/90252280/162052552-c43cd6fd-6b3f-47cd-88d9-95fb6589cdd9.png)
 
+## Andere vormen van Security
+
 ### Helmet
 
 Een andere manier om jouw applicatie te beveiligen is het gebruik maken van de npm package Helmet. Helmet zorgt ervoor dat de HTTP Headers beveiligd kunnen worden en er geen gevoelige data gelekt kan worden. Dit is nodig omdat zonder Helmet gebruikers simpelweg naar de dev tools moet gaan, vervolgens navigeren naar de network tab en dan alleen nog even de headers hoeft te bekijken en welke files hierin opgehaald worden. 
