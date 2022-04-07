@@ -24,12 +24,25 @@ Deze code wordt geactiveerd wanneer de gebruiker zijn/haar wachtwoord intypt en 
 
 ![Screenshot (219)](https://user-images.githubusercontent.com/90252280/162052552-c43cd6fd-6b3f-47cd-88d9-95fb6589cdd9.png)
 
+### Helmet
+
+Een andere manier om jouw applicatie te beveiligen is het gebruik maken van de npm package Helmet. Helmet zorgt ervoor dat de HTTP Headers beveiligd kunnen worden en er geen gevoelige data gelekt kan worden. Dit is nodig omdat zonder Helmet gebruikers simpelweg naar de dev tools moet gaan, vervolgens navigeren naar de network tab en dan alleen nog even de headers hoeft te bekijken en welke files hierin opgehaald worden. 
+
+### Rate-limiter
+
+Nog een manier om jouw applicatie zo veilig mogelijk te maken is het gebruik van een Rate-limiter. Een Rate-limiter zorgt ervoor dat er geen unlimited requests meer gestuurd kunnen worden vanuit gebruikers waardoor de servers moeite zoude kunnen krijgen. Hierdoor kunnen de gebruikers maar een bepaald aantal requests sturen en kunnen de servers blijven runnen.
+
 ## Bronnen:
 
 * Bcrypt NPM: [https://www.npmjs.com/package/bcrypt](https://www.npmjs.com/package/bcrypt)
 * password-hash - npm: [https://www.npmjs.com/package/password-hash](https://www.npmjs.com/package/password-hash)
 * Bcrypt Wikepedia: [https://en.wikipedia.org/wiki/Bcrypt](https://en.wikipedia.org/wiki/Bcrypt)
 * Autoriteitpersoonsgegevens: [https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/beveiliging/beveiliging-van-persoonsgegevens](https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/beveiliging/beveiliging-van-persoonsgegevens)
+* Helmet NPM: [https://www.npmjs.com/package/helmet](https://www.npmjs.com/package/helmet)
+* Secure Coding: [https://www.securecoding.com/blog/using-helmetjs/](https://www.securecoding.com/blog/using-helmetjs/)
+* Rate-limiter: [https://www.npmjs.com/package/express-rate-limit](https://www.npmjs.com/package/express-rate-limit)
+* Stripe: [https://stripe.com/blog/rate-limiters](https://stripe.com/blog/rate-limiters)
+
 
 
 
