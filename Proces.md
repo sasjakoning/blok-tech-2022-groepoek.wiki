@@ -20,3 +20,13 @@ Deze week hebben we ieders onze eigen feature uitgewerkt. We hebben elkaar gehol
 | Sasja  | Chris | Sandra  | Romy | Megan |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Bundler | Node Mailer | Topic....  | Compression  |  Topic... |
+
+We hebben op verschillende branches in github onze features gezet, en zijn langzamerhand de branches gaan mergen.
+de css liep af en toe wat stug, maar nadat onze Git-leader de css een overhaul heeft gegeven werkte alle styling weer samen. Romy is bezig geweest met het aanpassen van haar filter zodat het op de 'swiping' pagina paste, Megan heeft haar log in functie uitgewerkt, sandra heeft de profielpagina van haar gestyled en functies toegevoegd die passen bij ons concept en chris is bezig geweest met de match overzicht pagina en het maken van Handlebars partials zoals de navigatiebalk en de achtergrond.
+
+
+***
+# Week 3
+
+De laatste week was vooral in het thema van het repareren van code en merge conflicts op te lossen, zo hebben we nu alle branches kunnen mergen tot 1 applicatie, maar met hier en daar nog wat haperingen.
+De filter functie werkend te maken met de swipe functie was nog wel het moeilijkste, ook hadden Chris en Sasja een beetje moeite met het toevoegen van werkelijke matches op de matches pagina, maar uiteindelijk is alles goed gekomen.
