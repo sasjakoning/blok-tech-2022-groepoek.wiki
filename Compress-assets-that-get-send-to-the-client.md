@@ -22,10 +22,11 @@ Om CSS en JS te verkleinen, heb ik de express-module gebruikt, minifyzie [minify
 
 
 In deze schermafbeelding zien we dat de bestanden vrij groot zijn en dus meer bandbreedte nodig hebben om correct te laden.
-<img width="719" alt="Screenshot 2022-04-07 at 12 00 28" src="https://user-images.githubusercontent.com/94401597/162175376-45730fd3-5c37-4308-b531-666c3769f512.png">
+<img width="842" alt="Screenshot 2022-04-07 at 12 25 50" src="https://user-images.githubusercontent.com/94401597/162179135-41c01bc0-09e2-4e6f-9b42-e88f382f64b4.png">
 
 Na het verkleinen, verwijderen van de newlines, zien we dat de bestandsgrootte drastisch wordt verkleind:
-<img width="708" alt="Screenshot 2022-04-07 at 12 00 59" src="https://user-images.githubusercontent.com/94401597/162175441-0b062645-00ab-4d90-b86a-047a082d8104.png">
+<img width="835" alt="Screenshot 2022-04-07 at 12 25 18" src="https://user-images.githubusercontent.com/94401597/162179115-c145919f-a1b1-4816-857c-eeb059a1ff45.png">
+
 
 
 
